@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/obj/Debug/net9.0-ios/iossimulator-arm64/Entitlements.xcent /Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/bin/Debug/net9.0-ios/iossimulator-arm64/CalAI.Mobile.app

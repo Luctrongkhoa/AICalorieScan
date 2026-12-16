@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CalAI.Mobile.Views.Onboarding.OnboardingPage"
+    x:Name="Root"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="{StaticResource BackgroundColor}"
+    Shell.NavBarIsVisible="False">
+
+    <Grid Padding="22,28,22,24" RowDefinitions="*,Auto,Auto">
+        <CarouselView
+            x:Name="OnboardingCarousel"
+            ItemsSource="{Binding Steps}"
+            Position="{Binding CurrentStep, Mode=TwoWay}"
+            IsBounceEnabled="False"
+            Loop="False">
+            <CarouselView.ItemTemplate>
+                <DataTemplate>
+                    <Grid Padding="0,12" VerticalOptions="Center">
+                        <Border
+                            Padding="24"
+                            BackgroundColor="{StaticResource CardColor}"
+                            Stroke="Transparent">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="22" />
+                            </Border.StrokeShape>
+                            <VerticalStackLayout Spacing="18">
+                                <Label
+                                    FontSize="58"
+                                    HorizontalTextAlignment="Center"
+                                    Text="{Binding Emoji}" />
+                                <Label
+                                    FontAttributes="Bold"
+                                    FontSize="26"
+                                    HorizontalTextAlignment="Center"
+                                    Text="{Binding Title}"
+                                    TextColor="{StaticResource TextPrimary}" />
+                                <Label
+                                    FontSize="14"
+                                    HorizontalTextAlignment="Center"
+                                    LineBreakMode="WordWrap"
+                                    Text="{Binding Subtitle}"
+                                    TextColor="{StaticResource TextSecondary}" />
+
+                                <VerticalStackLayout IsVisible="{Binding IsStep1}" Spacing="12">
+                                    <DatePicker
+                                        BackgroundColor="#303030"
+                                        Date="{Binding BindingContext.BirthDate, Source={x:Reference Root}}"
+                                        TextColor="{StaticResource TextPrimary}" />
+                                    <Picker
+                                        BackgroundColor="#303030"
+                                        ItemsSource="{Binding BindingContext.GenderOptions, Source={x:Reference Root}}"
+                                        SelectedItem="{Binding BindingContext.SelectedGender, Source={x:Reference Root}}"
+                                        TextColor="{StaticResource TextPrimary}"
+                                        Title="Gender"
+                                        TitleColor="{StaticResource TextSecondary}" />
+                                </VerticalStackLayout>
+
+                                <VerticalStackLayout IsVisible="{Binding IsStep2}" Spacing="12">
+                                    <Label Style="{StaticResource SubtitleStyle}" Text="Height (cm)" />
+                                    <Grid ColumnDefinitions="*,76" ColumnSpacing="12">
+                                        <Slider
+                                            Maximum="220"
+                                            Minimum="120"
+                                            MinimumTrackColor="{StaticResource AccentColor}"
+                                            ThumbColor="{StaticResource AccentColor}"
+                                            Value="{Binding BindingContext.HeightCm, Source={x:Reference Root}}" />
+                                        <Entry
+                                            Grid.Column="1"
+                                            BackgroundColor="#303030"
+                                            Keyboard="Text"
+                                            MaxLength="5"
+                                            Text="{Binding BindingContext.HeightCmText, Source={x:Reference Root}, Mode=TwoWay}"
+                                            TextColor="{StaticResource TextPrimary}" />
+                                    </Grid>
+
+                                    <Label Style="{StaticResource SubtitleStyle}" Text="Weight (kg)" />
+                                    <Grid ColumnDefinitions="*,76" ColumnSpacing="12">
+                                        <Slider
+                                            Maximum="180"
+                                            Minimum="35"
+                                            MinimumTrackColor="{StaticResource AccentColor}"
+                                            ThumbColor="{StaticResource AccentColor}"
+                                            Value="{Binding BindingContext.WeightKg, Source={x:Reference Root}}" />
+                                        <Entry
+                                            Grid.Column="1"
+                                            BackgroundColor="#303030"
+                                            Keyboard="Text"
+                                            MaxLength="5"
+                                            Text="{Binding BindingContext.WeightKgText, Source={x:Reference Root}, Mode=TwoWay}"
+                                            TextColor="{StaticResource TextPrimary}" />
+                                    </Grid>
+                                </VerticalStackLayout>
+
+                                <VerticalStackLayout IsVisible="{Binding IsStep3}" Spacing="12">
+                                    <Picker
+                                        BackgroundColor="#303030"
+                                        ItemsSource="{Binding BindingContext.ActivityLevelOptions, Source={x:Reference Root}}"
+                                        SelectedItem="{Binding BindingContext.SelectedActivityLevel, Source={x:Reference Root}}"
+                                        TextColor="{StaticResource TextPrimary}"
+                                        Title="Activity Level"
+                                        TitleColor="{StaticResource TextSecondary}" />
+                                    <Picker
+                                        BackgroundColor="#303030"
+                                        ItemsSource="{Binding BindingContext.GoalTypeOptions, Source={x:Reference Root}}"
+                                        SelectedItem="{Binding BindingContext.SelectedGoalType, Source={x:Reference Root}}"
+                                        TextColor="{StaticResource TextPrimary}"
+                                        Title="Goal Type"
+                                        TitleColor="{StaticResource TextSecondary}" />
+                                </VerticalStackLayout>
+                            </VerticalStackLayout>
+                        </Border>
+                    </Grid>
+                </DataTemplate>
+            </CarouselView.ItemTemplate>
+        </CarouselView>
+
+        <VerticalStackLayout Grid.Row="1" Spacing="12">
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="8">
+                <Border HeightRequest="8" WidthRequest="8" BackgroundColor="#3A3A3A" Stroke="Transparent">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="4" />
+                    </Border.StrokeShape>
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding CurrentStep}" TargetType="Border" Value="0">
+                            <Setter Property="BackgroundColor" Value="{StaticResource AccentColor}" />
+                            <Setter Property="WidthRequest" Value="22" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                </Border>
+                <Border HeightRequest="8" WidthRequest="8" BackgroundColor="#3A3A3A" Stroke="Transparent">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="4" />
+                    </Border.StrokeShape>
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding CurrentStep}" TargetType="Border" Value="1">
+                            <Setter Property="BackgroundColor" Value="{StaticResource AccentColor}" />
+                            <Setter Property="WidthRequest" Value="22" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                </Border>
+                <Border HeightRequest="8" WidthRequest="8" BackgroundColor="#3A3A3A" Stroke="Transparent">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="4" />
+                    </Border.StrokeShape>
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding CurrentStep}" TargetType="Border" Value="2">
+                            <Setter Property="BackgroundColor" Value="{StaticResource AccentColor}" />
+                            <Setter Property="WidthRequest" Value="22" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                </Border>
+            </HorizontalStackLayout>
+
+            <Label
+                FontSize="13"
+                HorizontalTextAlignment="Center"
+                IsVisible="{Binding HasError}"
+                Text="{Binding ErrorMessage}"
+                TextColor="{StaticResource DangerColor}" />
+        </VerticalStackLayout>
+
+        <Grid Grid.Row="2" Margin="0,18,0,0" ColumnDefinitions="Auto,*" ColumnSpacing="12">
+            <Button
+                BackgroundColor="Transparent"
+                Command="{Binding BackCommand}"
+                IsVisible="{Binding IsFirstStep, Converter={StaticResource InverseBoolConverter}}"
+                Text="Back"
+                TextColor="{StaticResource TextSecondary}" />
+
+            <Button
+                Grid.Column="1"
+                Command="{Binding NextCommand}"
+                CornerRadius="24"
+                FontAttributes="Bold"
+                HeightRequest="52"
+                IsVisible="{Binding IsFinalStep, Converter={StaticResource InverseBoolConverter}}"
+                Text="Continue"
+                Style="{StaticResource PrimaryButtonStyle}" />
+
+            <Button
+                Grid.Column="1"
+                Command="{Binding CompleteCommand}"
+                CornerRadius="24"
+                FontAttributes="Bold"
+                HeightRequest="52"
+                IsVisible="{Binding IsFinalStep}"
+                Text="Start CalAI"
+                Style="{StaticResource PrimaryButtonStyle}" />
+        </Grid>
+    </Grid>
+</ContentPage>

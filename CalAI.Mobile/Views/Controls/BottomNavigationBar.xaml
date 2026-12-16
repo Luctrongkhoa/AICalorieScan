@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView
+    x:Class="CalAI.Mobile.Views.Controls.BottomNavigationBar"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Name="Root"
+    BackgroundColor="Transparent">
+
+    <Grid
+        Padding="20,0,20,18"
+        ColumnDefinitions="*,78"
+        ColumnSpacing="10"
+        HeightRequest="102">
+        <Border
+            BackgroundColor="#FFFFFF"
+            Stroke="#E7E7ED"
+            StrokeThickness="1"
+            StrokeShape="RoundRectangle 39"
+            VerticalOptions="End">
+            <Border.Shadow>
+                <Shadow
+                    Brush="#1F000000"
+                    Offset="0,8"
+                    Opacity="0.18"
+                    Radius="22" />
+            </Border.Shadow>
+
+            <Grid
+                Padding="7"
+                ColumnDefinitions="*,*,*"
+                HeightRequest="78">
+                <Border
+                    x:Name="HomeItem"
+                    BackgroundColor="Transparent"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 32">
+                    <Border.Triggers>
+                        <DataTrigger
+                            Binding="{Binding ActiveTab, Source={x:Reference Root}}"
+                            TargetType="Border"
+                            Value="Home">
+                            <Setter Property="BackgroundColor" Value="#F0F0F8" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <VerticalStackLayout HorizontalOptions="Center" Spacing="3" VerticalOptions="Center">
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="21"
+                            HorizontalTextAlignment="Center"
+                            Text="&#x2302;"
+                            TextColor="#85858C">
+                            <Label.Triggers>
+                                <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Label" Value="Home">
+                                    <Setter Property="TextColor" Value="#1F1B28" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="13"
+                            HorizontalTextAlignment="Center"
+                            Text="Home"
+                            TextColor="#85858C">
+                            <Label.Triggers>
+                                <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Label" Value="Home">
+                                    <Setter Property="TextColor" Value="#1F1B28" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+                    </VerticalStackLayout>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnHomeTapped" />
+                    </Border.GestureRecognizers>
+                </Border>
+
+                <Border
+                    Grid.Column="1"
+                    BackgroundColor="Transparent"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 32">
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Border" Value="Chat">
+                            <Setter Property="BackgroundColor" Value="#F0F0F8" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <VerticalStackLayout HorizontalOptions="Center" Spacing="3" VerticalOptions="Center">
+                        <AbsoluteLayout
+                            HeightRequest="24"
+                            WidthRequest="24">
+                            <Border
+                                AbsoluteLayout.LayoutBounds="4.8,6,14.4,12"
+                                BackgroundColor="Transparent"
+                                Stroke="#85858C"
+                                StrokeShape="RoundRectangle 2.4"
+                                StrokeThickness="1.44">
+                                <Border.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Border" Value="Chat">
+                                        <Setter Property="Stroke" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Border.Triggers>
+                            </Border>
+                            <Ellipse
+                                AbsoluteLayout.LayoutBounds="7.8,10.2,2.4,2.4"
+                                Fill="#85858C">
+                                <Ellipse.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Ellipse" Value="Chat">
+                                        <Setter Property="Fill" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Ellipse.Triggers>
+                            </Ellipse>
+                            <Ellipse
+                                AbsoluteLayout.LayoutBounds="13.8,10.2,2.4,2.4"
+                                Fill="#85858C">
+                                <Ellipse.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Ellipse" Value="Chat">
+                                        <Setter Property="Fill" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Ellipse.Triggers>
+                            </Ellipse>
+                            <Path
+                                Data="M9.6,15 H14.4"
+                                Stroke="#85858C"
+                                StrokeLineCap="Round"
+                                StrokeThickness="0.96">
+                                <Path.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Path" Value="Chat">
+                                        <Setter Property="Stroke" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Path.Triggers>
+                            </Path>
+                            <Path
+                                Data="M12,6 V3.6"
+                                Stroke="#85858C"
+                                StrokeLineCap="Round"
+                                StrokeThickness="0.96">
+                                <Path.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Path" Value="Chat">
+                                        <Setter Property="Stroke" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Path.Triggers>
+                            </Path>
+                            <Ellipse
+                                AbsoluteLayout.LayoutBounds="11.28,2.28,1.44,1.44"
+                                Fill="#85858C">
+                                <Ellipse.Triggers>
+                                    <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Ellipse" Value="Chat">
+                                        <Setter Property="Fill" Value="#1F1B28" />
+                                    </DataTrigger>
+                                </Ellipse.Triggers>
+                            </Ellipse>
+                        </AbsoluteLayout>
+                        <Label FontAttributes="Bold" FontSize="13" HorizontalTextAlignment="Center" Text="Chat" TextColor="#85858C">
+                            <Label.Triggers>
+                                <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Label" Value="Chat">
+                                    <Setter Property="TextColor" Value="#1F1B28" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+                    </VerticalStackLayout>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnChatTapped" />
+                    </Border.GestureRecognizers>
+                </Border>
+
+                <Border
+                    Grid.Column="2"
+                    BackgroundColor="Transparent"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 32">
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Border" Value="Profile">
+                            <Setter Property="BackgroundColor" Value="#F0F0F8" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <VerticalStackLayout HorizontalOptions="Center" Spacing="3" VerticalOptions="Center">
+                        <Label FontSize="21" HorizontalTextAlignment="Center" Text="&#x263A;" TextColor="#85858C">
+                            <Label.Triggers>
+                                <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Label" Value="Profile">
+                                    <Setter Property="TextColor" Value="#1F1B28" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+                        <Label FontAttributes="Bold" FontSize="13" HorizontalTextAlignment="Center" Text="HỒ SƠ" TextColor="#85858C">
+                            <Label.Triggers>
+                                <DataTrigger Binding="{Binding ActiveTab, Source={x:Reference Root}}" TargetType="Label" Value="Profile">
+                                    <Setter Property="TextColor" Value="#1F1B28" />
+                                </DataTrigger>
+                            </Label.Triggers>
+                        </Label>
+                    </VerticalStackLayout>
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnProfileTapped" />
+                    </Border.GestureRecognizers>
+                </Border>
+            </Grid>
+        </Border>
+
+        <Button
+            Grid.Column="1"
+            BackgroundColor="#1F1B28"
+            Clicked="OnScanButtonClicked"
+            CornerRadius="39"
+            FontAttributes="Bold"
+            FontSize="44"
+            HeightRequest="78"
+            Padding="0,-8,0,0"
+            Text="+"
+            TextColor="#FFFFFF"
+            VerticalOptions="End"
+            WidthRequest="78" />
+    </Grid>
+</ContentView>

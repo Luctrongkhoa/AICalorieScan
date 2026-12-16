@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CalAI.Mobile.Views.ScanPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:controls="clr-namespace:CalAI.Mobile.Views.Controls"
+    x:Name="ScanRoot"
+    BackgroundColor="#FFFFFF"
+    Shell.NavBarIsVisible="False">
+
+    <Grid BackgroundColor="#FFFFFF" RowDefinitions="*,Auto">
+    <Grid x:Name="ScanLayout" Grid.Row="0" RowDefinitions="*,*">
+        <Grid
+            x:Name="PreviewArea"
+            Grid.Row="0"
+            Grid.RowSpan="2"
+            BackgroundColor="#FFFFFF">
+            <Border
+                x:Name="ImageGlowBorder"
+                Margin="16,18,16,18"
+                BackgroundColor="#FFFFFF"
+                Stroke="#E7E7ED"
+                StrokeShape="RoundRectangle 28"
+                StrokeThickness="2">
+                <Border.Triggers>
+                    <DataTrigger
+                        Binding="{Binding HasScanResult}"
+                        TargetType="Border"
+                        Value="True">
+                        <Setter Property="Margin" Value="0" />
+                        <Setter Property="Stroke" Value="Transparent" />
+                        <Setter Property="StrokeThickness" Value="0" />
+                        <Setter Property="StrokeShape" Value="RoundRectangle 0" />
+                    </DataTrigger>
+                </Border.Triggers>
+                <Grid>
+                    <Image
+                        Aspect="AspectFill"
+                        IsVisible="{Binding HasCapturedImage}"
+                        Source="{Binding CapturedImage}" />
+
+                    <VerticalStackLayout
+                        Padding="28"
+                        HorizontalOptions="Center"
+                        IsVisible="{Binding HasNoCapturedImage}"
+                        Spacing="22"
+                        VerticalOptions="Center">
+                        <Border
+                            BackgroundColor="#F7F7FA"
+                            HeightRequest="132"
+                            HorizontalOptions="Center"
+                            Stroke="#E7E7ED"
+                            StrokeShape="RoundRectangle 66"
+                            StrokeThickness="1"
+                            WidthRequest="132">
+                            <Image
+                                Margin="34"
+                                Opacity="0.92"
+                                Source="camera_outline.png" />
+                        </Border>
+
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="24"
+                            HorizontalTextAlignment="Center"
+                            Text="Quét bữa ăn của bạn"
+                            TextColor="#000000" />
+
+                        <Grid
+                            ColumnDefinitions="*,*"
+                            ColumnSpacing="12"
+                            HorizontalOptions="Center"
+                            WidthRequest="286">
+                            <Button
+                                BackgroundColor="#000000"
+                                Command="{Binding TakePhotoCommand}"
+                                CornerRadius="24"
+                                FontAttributes="Bold"
+                                HeightRequest="52"
+                                Text="Camera"
+                                TextColor="#FFFFFF" />
+                            <Button
+                                Grid.Column="1"
+                                BackgroundColor="#000000"
+                                Clicked="OnGalleryClicked"
+                                CornerRadius="24"
+                                FontAttributes="Bold"
+                                HeightRequest="52"
+                                Text="Gallery"
+                                TextColor="#FFFFFF" />
+                        </Grid>
+
+                        <Label
+                            FontSize="13"
+                            HorizontalTextAlignment="Center"
+                            IsVisible="{Binding HasError}"
+                            Text="{Binding ErrorMessage}"
+                            TextColor="{StaticResource DangerColor}" />
+                    </VerticalStackLayout>
+                </Grid>
+            </Border>
+
+            <VerticalStackLayout
+                Margin="20,58,20,0"
+                HorizontalOptions="Fill"
+                IsVisible="{Binding HasCapturedImageWithoutScanResult}"
+                Spacing="10"
+                VerticalOptions="Start">
+                <Grid ColumnDefinitions="Auto,*,Auto">
+                    <Button
+                        BackgroundColor="#B3000000"
+                        Command="{Binding AnalyzeCommand}"
+                        CornerRadius="22"
+                        FontAttributes="Bold"
+                        HeightRequest="44"
+                        Text="Scan"
+                        TextColor="#FFFFFF"
+                        WidthRequest="92" />
+                    <Button
+                        Grid.Column="2"
+                        BackgroundColor="#B3000000"
+                        Clicked="OnGalleryClicked"
+                        CornerRadius="22"
+                        FontAttributes="Bold"
+                        HeightRequest="44"
+                        Text="Gallery"
+                        TextColor="#FFFFFF"
+                        WidthRequest="94" />
+                </Grid>
+
+                <Border
+                    Padding="14,10"
+                    BackgroundColor="#D91A1A1A"
+                    IsVisible="{Binding HasError}"
+                    Stroke="#55FF5252"
+                    StrokeShape="RoundRectangle 18">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="13"
+                        LineBreakMode="WordWrap"
+                        MaxLines="3"
+                        Text="{Binding ErrorMessage}"
+                        TextColor="{StaticResource DangerColor}" />
+                </Border>
+
+                <Border
+                    Padding="14,10"
+                    BackgroundColor="#D91A1A1A"
+                    IsVisible="{Binding HasStatus}"
+                    Stroke="#5500C853"
+                    StrokeShape="RoundRectangle 18">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="13"
+                        LineBreakMode="WordWrap"
+                        MaxLines="2"
+                        Text="{Binding StatusMessage}"
+                        TextColor="{StaticResource AccentSecondary}" />
+                </Border>
+            </VerticalStackLayout>
+        </Grid>
+
+        <Border
+            x:Name="ResultCard"
+            Grid.Row="1"
+            Margin="0"
+            Padding="18,14,18,16"
+            BackgroundColor="#FAFAFA"
+            IsVisible="{Binding HasScanResult}"
+            Stroke="#ECECEC"
+            StrokeShape="RoundRectangle 32"
+            VerticalOptions="Fill">
+            <Border.Shadow>
+                <Shadow
+                    Brush="#D9000000"
+                    Offset="0,-10"
+                    Opacity="0.38"
+                    Radius="30" />
+            </Border.Shadow>
+
+            <Grid RowDefinitions="Auto,*,Auto" RowSpacing="10">
+                <BoxView
+                    BackgroundColor="#D8D8D8"
+                    CornerRadius="2"
+                    HeightRequest="4"
+                    HorizontalOptions="Center"
+                    WidthRequest="44" />
+
+                <ScrollView Grid.Row="1" VerticalScrollBarVisibility="Never">
+                    <VerticalStackLayout Spacing="12">
+                        <Grid ColumnDefinitions="*,Auto" RowDefinitions="Auto,Auto" RowSpacing="8">
+                            <HorizontalStackLayout Spacing="8">
+                                <Label
+                                    FontAttributes="Bold"
+                                    FontSize="13"
+                                    Text="Thời gian chụp"
+                                    TextColor="#7C7C86" />
+                                <Label
+                                    FontSize="13"
+                                    Text="{Binding CapturedAtText}"
+                                    TextColor="#A3A3AA" />
+                            </HorizontalStackLayout>
+
+                            <Label
+                                Grid.Column="1"
+                                FontAttributes="Bold"
+                                FontSize="13"
+                                HorizontalTextAlignment="End"
+                                Text="{Binding NutritionSourceText}"
+                                TextColor="#16833B" />
+
+                            <Label
+                                Grid.Row="1"
+                                Grid.ColumnSpan="2"
+                                FontAttributes="Bold"
+                                FontSize="22"
+                                LineBreakMode="TailTruncation"
+                                MaxLines="2"
+                                Text="{Binding FoodNameText}"
+                                TextColor="#1F1D27" />
+                        </Grid>
+
+                        <Border
+                            Margin="-2,0,-2,0"
+                            Padding="14,10"
+                            BackgroundColor="#FFFFFF"
+                            Stroke="#F1F1F4"
+                            StrokeShape="RoundRectangle 22">
+                            <Border.Shadow>
+                                <Shadow
+                                    Brush="#24000000"
+                                    Offset="0,8"
+                                    Opacity="0.16"
+                                    Radius="18" />
+                            </Border.Shadow>
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+                                <Border
+                                    BackgroundColor="#F4F2FB"
+                                    HeightRequest="52"
+                                    Stroke="Transparent"
+                                    StrokeShape="RoundRectangle 16"
+                                    VerticalOptions="Center"
+                                    WidthRequest="52">
+                                    <Label
+                                        FontAttributes="Bold"
+                                        FontSize="14"
+                                        HorizontalTextAlignment="Center"
+                                        Text="cal"
+                                        TextColor="#201C2A"
+                                        VerticalTextAlignment="Center" />
+                                </Border>
+
+                                <VerticalStackLayout Grid.Column="1" Spacing="0" VerticalOptions="Center">
+                                    <Label
+                                        FontSize="15"
+                                        Text="Calories"
+                                        TextColor="#4D4B55" />
+                                    <HorizontalStackLayout Spacing="6">
+                                        <Label
+                                            FontAttributes="Bold"
+                                            FontSize="36"
+                                            Text="{Binding AdjustedCaloriesText}"
+                                            TextColor="#1F1D27" />
+                                        <Label
+                                            FontAttributes="Bold"
+                                            FontSize="15"
+                                            Text="kcal"
+                                            TextColor="#85838C"
+                                            VerticalOptions="Center" />
+                                    </HorizontalStackLayout>
+                                </VerticalStackLayout>
+
+                                <Border
+                                    Grid.Column="2"
+                                    Padding="12,7"
+                                    BackgroundColor="#F7F7F8"
+                                    Stroke="#E5E5EA"
+                                    StrokeShape="RoundRectangle 18"
+                                    VerticalOptions="Center">
+                                    <VerticalStackLayout Spacing="0">
+                                        <Label
+                                            FontAttributes="Bold"
+                                            FontSize="12"
+                                            HorizontalTextAlignment="Center"
+                                            Text="{Binding SelectedMealType}"
+                                            TextColor="#1F1D27" />
+                                        <Label
+                                            FontSize="11"
+                                            HorizontalTextAlignment="Center"
+                                            Text="Meal"
+                                            TextColor="#85838C" />
+                                    </VerticalStackLayout>
+                                </Border>
+                            </Grid>
+                        </Border>
+
+                        <Grid ColumnDefinitions="*,*,*" ColumnSpacing="10">
+                            <Border Padding="12,10" BackgroundColor="#FFFFFF" Stroke="#EEEEF2" StrokeShape="RoundRectangle 18">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold" FontSize="12" Text="Protein" TextColor="#7E7C86" />
+                                    <Label FontAttributes="Bold" FontSize="20" Text="{Binding ProteinText}" TextColor="#1F1D27" />
+                                </VerticalStackLayout>
+                            </Border>
+                            <Border Grid.Column="1" Padding="12,10" BackgroundColor="#FFFFFF" Stroke="#EEEEF2" StrokeShape="RoundRectangle 18">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold" FontSize="12" Text="Carbs" TextColor="#7E7C86" />
+                                    <Label FontAttributes="Bold" FontSize="20" Text="{Binding CarbsText}" TextColor="#1F1D27" />
+                                </VerticalStackLayout>
+                            </Border>
+                            <Border Grid.Column="2" Padding="12,10" BackgroundColor="#FFFFFF" Stroke="#EEEEF2" StrokeShape="RoundRectangle 18">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold" FontSize="12" Text="Fats" TextColor="#7E7C86" />
+                                    <Label FontAttributes="Bold" FontSize="20" Text="{Binding FatText}" TextColor="#1F1D27" />
+                                </VerticalStackLayout>
+                            </Border>
+                        </Grid>
+
+                        <Label
+                            FontSize="13"
+                            IsVisible="{Binding HasError}"
+                            Text="{Binding ErrorMessage}"
+                            TextColor="{StaticResource DangerColor}" />
+                        <Label
+                            FontSize="13"
+                            IsVisible="{Binding HasStatus}"
+                            Text="{Binding StatusMessage}"
+                            TextColor="#16833B" />
+
+                    </VerticalStackLayout>
+                </ScrollView>
+
+                <Grid Grid.Row="2" ColumnDefinitions="*,*" ColumnSpacing="12">
+                    <Button
+                        BackgroundColor="#FFFFFF"
+                        BorderColor="#E4E4E8"
+                        BorderWidth="1"
+                        Command="{Binding SaveLogCommand}"
+                        CornerRadius="24"
+                        FontAttributes="Bold"
+                        HeightRequest="50"
+                        Text="Lưu thông tin"
+                        TextColor="#1F1D27" />
+                    <Button
+                        Grid.Column="1"
+                        BackgroundColor="#1F1D27"
+                        Command="{Binding DoneCommand}"
+                        CornerRadius="24"
+                        FontAttributes="Bold"
+                        HeightRequest="50"
+                        Text="Xong"
+                        TextColor="#FFFFFF" />
+                </Grid>
+            </Grid>
+        </Border>
+
+        <Grid
+            x:Name="LoadingOverlay"
+            BackgroundColor="#DD000000"
+            InputTransparent="False"
+            IsVisible="{Binding IsAnalyzing}">
+            <VerticalStackLayout
+                HorizontalOptions="Center"
+                Spacing="26"
+                VerticalOptions="Center">
+                <Grid HeightRequest="150" WidthRequest="150">
+                    <Ellipse
+                        x:Name="PulseRing"
+                        Fill="Transparent"
+                        HeightRequest="112"
+                        HorizontalOptions="Center"
+                        Stroke="{StaticResource AccentColor}"
+                        StrokeThickness="5"
+                        VerticalOptions="Center"
+                        WidthRequest="112" />
+                    <Ellipse
+                        Fill="#1A00C853"
+                        HeightRequest="82"
+                        HorizontalOptions="Center"
+                        Stroke="#6600C853"
+                        StrokeThickness="1"
+                        VerticalOptions="Center"
+                        WidthRequest="82" />
+                    <ActivityIndicator
+                        Color="{StaticResource AccentSecondary}"
+                        HeightRequest="54"
+                        HorizontalOptions="Center"
+                        IsRunning="{Binding IsAnalyzing}"
+                        VerticalOptions="Center"
+                        WidthRequest="54" />
+                </Grid>
+                <Label
+                    FontAttributes="Bold"
+                    FontSize="18"
+                    HorizontalTextAlignment="Center"
+                    Text="Analyzing your meal with AI..."
+                    TextColor="{StaticResource TextPrimary}" />
+            </VerticalStackLayout>
+        </Grid>
+    </Grid>
+        <controls:BottomNavigationBar Grid.Row="1" ActiveTab="Scan" />
+    </Grid>
+</ContentPage>

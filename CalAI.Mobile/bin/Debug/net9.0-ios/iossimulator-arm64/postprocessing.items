@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="CalAI.Mobile.app/CalAI.Mobile">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>CalAI.Mobile.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>CalAI.Mobile.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/obj/Debug/net9.0-ios/iossimulator-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>CalAI.Mobile.app.dSYM</DSymName>
+      <SourceProjectPath>/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

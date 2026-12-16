@@ -1,0 +1,104 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
+build_property._MvvmToolkitIsUsingWindowsRuntimePack = false
+build_property.CsWinRTComponent = 
+build_property.CsWinRTAotOptimizerEnabled = 
+build_property.CsWinRTAotWarningLevel = 
+build_property.TargetFramework = net9.0-android
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CalAI.Mobile
+build_property.ProjectDir = /Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Colors.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Styles.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/Auth/ForgotPasswordPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.Auth.ForgotPasswordPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/Auth/ForgotPasswordPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/Auth/ForgotPasswordPage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/Auth/SignInPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.Auth.SignInPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/Auth/SignInPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/Auth/SignInPage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/Auth/SignUpPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.Auth.SignUpPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/Auth/SignUpPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/Auth/SignUpPage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/ChatPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.ChatPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/ChatPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/ChatPage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/Controls/BottomNavigationBar.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.Controls.BottomNavigationBar.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/Controls/BottomNavigationBar.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/Controls/BottomNavigationBar.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/HomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.HomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/HomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/HomePage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/Onboarding/OnboardingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.Onboarding.OnboardingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/Onboarding/OnboardingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/Onboarding/OnboardingPage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/ProfilePage.xaml
+
+[/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Mobile/Views/ScanPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = CalAI.Mobile.Views.ScanPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/ScanPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/ScanPage.xaml

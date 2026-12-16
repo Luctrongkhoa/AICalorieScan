@@ -1,0 +1,1083 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CalAI.Mobile</name>
+    </assembly>
+    <members>
+        <member name="T:CalAI.Mobile.ViewModels.Auth.SignInViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.Email">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.email"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.Password">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.password"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.IsLoading">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.isLoading"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.IsPasswordVisible">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.isPasswordVisible"/>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.signInCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.SignInCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.SignInCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignInViewModel.SignInAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.togglePasswordCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.TogglePasswordCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.TogglePasswordCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignInViewModel.TogglePassword"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.navigateToSignUpCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.NavigateToSignUpCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.NavigateToSignUpCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignInViewModel.NavigateToSignUpAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignInViewModel.forgotPasswordCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.ForgotPasswordCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignInViewModel.ForgotPasswordCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignInViewModel.ForgotPasswordAsync"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.Auth.SignUpViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.FirstName">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.firstName"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.LastName">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.lastName"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.Email">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.email"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.Password">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.password"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.IsLoading">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.isLoading"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.IsPasswordVisible">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.isPasswordVisible"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.PasswordStrength">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.passwordStrength"/>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.OnPasswordChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.Password"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.Password"/> is changed.</remarks>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.signUpCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.SignUpCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.SignUpCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.SignUpAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.togglePasswordCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.TogglePasswordCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.TogglePasswordCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.TogglePassword"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.navigateToSignInCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.NavigateToSignInCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.NavigateToSignInCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.Auth.SignUpViewModel.NavigateToSignInAsync"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.ChatViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.InputText">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ChatViewModel.inputText"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.IsThinking">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ChatViewModel.isThinking"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.ThinkingText">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ChatViewModel.thinkingText"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.AreSuggestionsVisible">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ChatViewModel.areSuggestionsVisible"/>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ChatViewModel.sendCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ChatViewModel.SendCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.SendCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ChatViewModel.SendAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ChatViewModel.sendSuggestionCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ChatViewModel.SendSuggestionCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.SendSuggestionCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ChatViewModel.SendSuggestion(System.String)"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ChatViewModel.clearChatCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ChatViewModel.ClearChatCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatViewModel.ClearChatCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ChatViewModel.ClearChat"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.ChatMessageViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ChatMessageViewModel.Content">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ChatMessageViewModel.content"/>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.HomeViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.Greeting">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.greeting"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.UserName">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.userName"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.CurrentDateText">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.currentDateText"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.TodayCalories">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.todayCalories"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.GoalCalories">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.goalCalories"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.CalorieProgress">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.calorieProgress"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.proteinG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinGoalG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.proteinGoalG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.carbsG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsGoalG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.carbsGoalG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.FatG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.fatG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.FatGoalG">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.fatGoalG"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.SelectedDate">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.selectedDate"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.IsBusy">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.isBusy"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.ErrorMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.HomeViewModel.errorMessage"/>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnTodayCaloriesChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.TodayCalories"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.TodayCalories"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnGoalCaloriesChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.GoalCalories"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.GoalCalories"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnProteinGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnProteinGoalGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinGoalG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ProteinGoalG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnCarbsGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnCarbsGoalGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsGoalG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.CarbsGoalG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnFatGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.FatG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.FatG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnFatGoalGChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.FatGoalG"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.FatGoalG"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnSelectedDateChanged(System.DateOnly)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.SelectedDate"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.SelectedDate"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.HomeViewModel.OnErrorMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ErrorMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.ErrorMessage"/> is changed.</remarks>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.HomeViewModel.refreshCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.RefreshCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.RefreshCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.HomeViewModel.RefreshAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.HomeViewModel.deleteLogCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.DeleteLogCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.DeleteLogCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.HomeViewModel.DeleteLogAsync(System.Guid)"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.HomeViewModel.selectDayCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.HomeViewModel.SelectDayCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.HomeViewModel.SelectDayCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand`1"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.HomeViewModel.SelectDayAsync(System.DateOnly)"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.OnboardingViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.CurrentStep">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.currentStep"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.Name">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.name"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.Email">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.email"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.Password">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.password"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.BirthDate">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.birthDate"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.SelectedGender">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.selectedGender"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCm">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.heightCm"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCmText">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.heightCmText"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKg">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.weightKg"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKgText">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.weightKgText"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.SelectedActivityLevel">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.selectedActivityLevel"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.SelectedGoalType">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.selectedGoalType"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.IsBusy">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.isBusy"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.ErrorMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.errorMessage"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.AccountErrorMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.OnboardingViewModel.accountErrorMessage"/>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnCurrentStepChanged(System.Int32)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.CurrentStep"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.CurrentStep"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnEmailChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.Email"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.Email"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnHeightCmChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCm"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCm"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnHeightCmTextChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCmText"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.HeightCmText"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnWeightKgChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKg"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKg"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnWeightKgTextChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKgText"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.WeightKgText"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnErrorMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.ErrorMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.ErrorMessage"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.OnboardingViewModel.OnAccountErrorMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.AccountErrorMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.AccountErrorMessage"/> is changed.</remarks>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.OnboardingViewModel.nextCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.NextCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.NextCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.OnboardingViewModel.NextAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.OnboardingViewModel.backCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.BackCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.BackCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.OnboardingViewModel.Back"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.OnboardingViewModel.completeCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.OnboardingViewModel.CompleteCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.OnboardingViewModel.CompleteCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.OnboardingViewModel.CompleteAsync"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.ProfileViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.Name">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.name"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.Email">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.email"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.Initials">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.initials"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.WeightKg">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.weightKg"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.HeightCm">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.heightCm"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.DailyCalorieTarget">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.dailyCalorieTarget"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.SelectedActivityLevel">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.selectedActivityLevel"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.SelectedGoalType">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.selectedGoalType"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.IsEditExpanded">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.isEditExpanded"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.IsBusy">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.isBusy"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.StatusMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ProfileViewModel.statusMessage"/>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnNameChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.Name"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.Name"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnWeightKgChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.WeightKg"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.WeightKg"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnHeightCmChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.HeightCm"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.HeightCm"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnDailyCalorieTargetChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.DailyCalorieTarget"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.DailyCalorieTarget"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnSelectedGoalTypeChanged(CalAI.Mobile.ViewModels.GoalTypeOption)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.SelectedGoalType"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.SelectedGoalType"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ProfileViewModel.OnStatusMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.StatusMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.StatusMessage"/> is changed.</remarks>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ProfileViewModel.refreshCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.RefreshCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.RefreshCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ProfileViewModel.RefreshAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ProfileViewModel.toggleEditCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.ToggleEditCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.ToggleEditCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ProfileViewModel.ToggleEdit"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ProfileViewModel.saveCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.SaveCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.SaveCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ProfileViewModel.SaveAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ProfileViewModel.signOutCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ProfileViewModel.SignOutCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ProfileViewModel.SignOutCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ProfileViewModel.SignOut"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.WeeklyCalorieBarViewModel">
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.WeeklyCalorieBarViewModel.Calories">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.WeeklyCalorieBarViewModel.calories"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.WeeklyCalorieBarViewModel.GoalCalories">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.WeeklyCalorieBarViewModel.goalCalories"/>
+        </member>
+        <member name="T:CalAI.Mobile.ViewModels.ScanViewModel">
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+            <inheritdoc/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedImage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.capturedImage"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.IsAnalyzing">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.isAnalyzing"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.ScanResult">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.scanResult"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.SelectedMealType">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.selectedMealType"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.PortionGrams">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.portionGrams"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.ErrorMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.errorMessage"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.StatusMessage">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.statusMessage"/>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedAt">
+            <inheritdoc cref="F:CalAI.Mobile.ViewModels.ScanViewModel.capturedAt"/>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnCapturedImageChanged(Microsoft.Maui.Controls.ImageSource)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedImage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedImage"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnScanResultChanged(CalAI.Core.DTOs.FoodScanResponse)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.ScanResult"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.ScanResult"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnSelectedMealTypeChanged(CalAI.Core.Models.MealType)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.SelectedMealType"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.SelectedMealType"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnPortionGramsChanged(System.Single)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.PortionGrams"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.PortionGrams"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnErrorMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.ErrorMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.ErrorMessage"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnStatusMessageChanged(System.String)">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.StatusMessage"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.StatusMessage"/> is changed.</remarks>
+        </member>
+        <member name="M:CalAI.Mobile.ViewModels.ScanViewModel.OnCapturedAtChanged(System.Nullable{System.DateTime})">
+            <summary>Executes the logic for when <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedAt"/> just changed.</summary>
+            <param name="value">The new property value that was set.</param>
+            <remarks>This method is invoked right after the value of <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.CapturedAt"/> is changed.</remarks>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.takePhotoCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.TakePhotoCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.TakePhotoCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.TakePhotoAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.pickFromGalleryCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.PickFromGalleryCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.PickFromGalleryCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.PickFromGalleryAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.analyzeCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.AnalyzeCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.AnalyzeCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.AnalyzeAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.saveLogCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.SaveLogCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.SaveLogCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IAsyncRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.SaveLogAsync"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.doneCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.DoneCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.DoneCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.Done"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.retryCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.RetryCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.RetryCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.Retry"/>.</summary>
+        </member>
+        <member name="F:CalAI.Mobile.ViewModels.ScanViewModel.selectMealTypeCommand">
+            <summary>The backing field for <see cref="P:CalAI.Mobile.ViewModels.ScanViewModel.SelectMealTypeCommand"/>.</summary>
+        </member>
+        <member name="P:CalAI.Mobile.ViewModels.ScanViewModel.SelectMealTypeCommand">
+            <summary>Gets an <see cref="T:CommunityToolkit.Mvvm.Input.IRelayCommand`1"/> instance wrapping <see cref="M:CalAI.Mobile.ViewModels.ScanViewModel.SelectMealType(System.String)"/>.</summary>
+        </member>
+        <member name="T:CalAI.Mobile.Resource">
+            <summary>
+            Android Resource Designer class.
+            Exposes the Android Resource designer assembly into the project Namespace.
+            </summary>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Button.TextColorTo(Microsoft.Maui.Controls.Button,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_DatePicker.TextColorTo(Microsoft.Maui.Controls.DatePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Editor.TextColorTo(Microsoft.Maui.Controls.Editor,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Entry.TextColorTo(Microsoft.Maui.Controls.Entry,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_InputView.TextColorTo(Microsoft.Maui.Controls.InputView,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Label.TextColorTo(Microsoft.Maui.Controls.Label,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_Picker.TextColorTo(Microsoft.Maui.Controls.Picker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_RadioButton.TextColorTo(Microsoft.Maui.Controls.RadioButton,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_SearchBar.TextColorTo(Microsoft.Maui.Controls.SearchBar,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="M:Microsoft.Maui.Controls.ColorAnimationExtensions_TimePicker.TextColorTo(Microsoft.Maui.Controls.TimePicker,Microsoft.Maui.Graphics.Color,System.UInt32,System.UInt32,Microsoft.Maui.Easing,System.Threading.CancellationToken)">
+            <summary>
+            Animates the TextColor of an <see cref = "T:Microsoft.Maui.ITextStyle"/> to the given color
+            </summary>
+            <param name = "element"></param>
+            <param name = "color">The target color to animate the <see cref = "P:Microsoft.Maui.ITextStyle.TextColor"/> to</param>
+            <param name = "rate">The time, in milliseconds, between the frames of the animation</param>
+            <param name = "length">The duration, in milliseconds, of the animation</param>
+            <param name = "easing">The easing function to be used in the animation</param>
+            <param name = "token"><see cref = "T:System.Threading.CancellationToken"/></param>
+            <returns>Value indicating if the animation completed successfully or not</returns>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsPasswordVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsPasswordVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsPasswordHidden">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsPasswordHidden" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PasswordToggleIcon">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PasswordToggleIcon" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FirstName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FirstName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.LastName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "LastName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PasswordStrength">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PasswordStrength" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PasswordStrengthText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PasswordStrengthText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PasswordStrengthColor">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PasswordStrengthColor" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StrengthBar1Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StrengthBar1Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StrengthBar2Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StrengthBar2Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StrengthBar3Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StrengthBar3Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StrengthBar4Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StrengthBar4Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.InputText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "InputText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsThinking">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsThinking" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ThinkingText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ThinkingText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AreSuggestionsVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AreSuggestionsVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Content">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Content" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Greeting">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Greeting" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.UserName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "UserName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CurrentDateText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CurrentDateText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.TodayCalories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "TodayCalories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.GoalCalories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "GoalCalories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CalorieProgress">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CalorieProgress" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ProteinG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ProteinG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ProteinGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ProteinGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CarbsG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CarbsG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CarbsGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CarbsGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FatG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FatG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.FatGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "FatGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CurrentStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CurrentStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsFirstStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsFirstStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsFinalStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsFinalStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ProgressText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ProgressText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.BirthDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "BirthDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedGender">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedGender" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.HeightCm">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "HeightCm" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.HeightCmText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "HeightCmText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.WeightKg">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "WeightKg" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.WeightKgText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "WeightKgText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedActivityLevel">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedActivityLevel" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedGoalType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedGoalType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.AccountErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "AccountErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Initials">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Initials" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.DailyCalorieTarget">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "DailyCalorieTarget" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsEditExpanded">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsEditExpanded" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.StatusMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "StatusMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.Calories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "Calories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CapturedImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CapturedImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.IsAnalyzing">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "IsAnalyzing" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.ScanResult">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "ScanResult" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.SelectedMealType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "SelectedMealType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.PortionGrams">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "PortionGrams" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangingArgs.CapturedAt">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangingEventArgs"/> instance for all "CapturedAt" generated properties.</summary>
+        </member>
+        <member name="T:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs">
+            <summary>
+            A helper type providing cached, reusable <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instances
+            for all properties generated with <see cref="T:CommunityToolkit.Mvvm.ComponentModel.ObservablePropertyAttribute"/>.
+            </summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Email">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Email" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Password">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Password" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsLoading">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsLoading" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsPasswordVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsPasswordVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsPasswordHidden">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsPasswordHidden" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PasswordToggleIcon">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PasswordToggleIcon" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FirstName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FirstName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.LastName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "LastName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PasswordStrength">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PasswordStrength" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PasswordStrengthText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PasswordStrengthText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PasswordStrengthColor">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PasswordStrengthColor" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StrengthBar1Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StrengthBar1Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StrengthBar2Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StrengthBar2Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StrengthBar3Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StrengthBar3Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StrengthBar4Color">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StrengthBar4Color" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.InputText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "InputText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsThinking">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsThinking" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ThinkingText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ThinkingText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AreSuggestionsVisible">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AreSuggestionsVisible" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Content">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Content" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Greeting">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Greeting" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.UserName">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "UserName" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CurrentDateText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CurrentDateText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.TodayCalories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "TodayCalories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.GoalCalories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "GoalCalories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CalorieProgress">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CalorieProgress" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ProteinG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ProteinG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ProteinGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ProteinGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CarbsG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CarbsG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CarbsGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CarbsGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FatG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FatG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.FatGoalG">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "FatGoalG" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsBusy">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsBusy" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CurrentStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CurrentStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsFirstStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsFirstStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsFinalStep">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsFinalStep" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ProgressText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ProgressText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Name">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Name" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.BirthDate">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "BirthDate" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedGender">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedGender" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.HeightCm">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "HeightCm" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.HeightCmText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "HeightCmText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.WeightKg">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "WeightKg" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.WeightKgText">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "WeightKgText" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedActivityLevel">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedActivityLevel" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedGoalType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedGoalType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.AccountErrorMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "AccountErrorMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Initials">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Initials" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.DailyCalorieTarget">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "DailyCalorieTarget" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsEditExpanded">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsEditExpanded" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.StatusMessage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "StatusMessage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.Calories">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "Calories" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CapturedImage">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CapturedImage" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.IsAnalyzing">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "IsAnalyzing" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.ScanResult">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "ScanResult" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.SelectedMealType">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "SelectedMealType" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.PortionGrams">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "PortionGrams" generated properties.</summary>
+        </member>
+        <member name="F:CommunityToolkit.Mvvm.ComponentModel.__Internals.__KnownINotifyPropertyChangedArgs.CapturedAt">
+            <summary>The cached <see cref="T:System.ComponentModel.PropertyChangedEventArgs"/> instance for all "CapturedAt" generated properties.</summary>
+        </member>
+    </members>
+</doc>

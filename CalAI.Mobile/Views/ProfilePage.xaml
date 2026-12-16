@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CalAI.Mobile.Views.ProfilePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:behaviors="clr-namespace:CalAI.Mobile.Behaviors"
+    xmlns:controls="clr-namespace:CalAI.Mobile.Views.Controls"
+    BackgroundColor="#FAF9F7"
+    Shell.NavBarIsVisible="False">
+
+    <Grid BackgroundColor="#FAF9F7" RowDefinitions="*,Auto">
+        <ScrollView Grid.Row="0" VerticalScrollBarVisibility="Never">
+            <VerticalStackLayout Padding="24,28,24,28" Spacing="20">
+                <Grid ColumnDefinitions="88,*" ColumnSpacing="18">
+                    <Border
+                        BackgroundColor="#F8FAFE"
+                        HeightRequest="88"
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 44"
+                        WidthRequest="88">
+                        <Border.Shadow>
+                            <Shadow
+                                Brush="#24334D"
+                                Offset="0,12"
+                                Opacity="0.10"
+                                Radius="24" />
+                        </Border.Shadow>
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="27"
+                            HorizontalTextAlignment="Center"
+                            Text="{Binding Initials}"
+                            TextColor="#14A64B"
+                            VerticalTextAlignment="Center" />
+                    </Border>
+
+                    <VerticalStackLayout
+                        Grid.Column="1"
+                        Spacing="2"
+                        VerticalOptions="Center">
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="29"
+                            LineBreakMode="TailTruncation"
+                            Text="{Binding Name}"
+                            TextColor="#232B3A" />
+                        <Label
+                            FontSize="15"
+                            LineBreakMode="TailTruncation"
+                            Text="{Binding Email}"
+                            TextColor="#6E788B" />
+                    </VerticalStackLayout>
+                </Grid>
+
+                <Grid
+                    ColumnDefinitions="*,*,*"
+                    ColumnSpacing="18"
+                    HeightRequest="118"
+                    Margin="0,10,0,0">
+                    <Border
+                        Padding="10,16"
+                        BackgroundColor="#F8FAFE"
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 20">
+                        <Border.Shadow>
+                            <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                        </Border.Shadow>
+                        <VerticalStackLayout HorizontalOptions="Center" Spacing="8" VerticalOptions="Center">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="11"
+                                HorizontalTextAlignment="Center"
+                                Text="CÂN NẶNG"
+                                TextColor="#A2ACBC" />
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="21"
+                                HorizontalTextAlignment="Center"
+                                Text="{Binding WeightText}"
+                                TextColor="#202838" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border
+                        Grid.Column="1"
+                        Padding="10,16"
+                        BackgroundColor="#F8FAFE"
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 20">
+                        <Border.Shadow>
+                            <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                        </Border.Shadow>
+                        <VerticalStackLayout HorizontalOptions="Center" Spacing="8" VerticalOptions="Center">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="11"
+                                HorizontalTextAlignment="Center"
+                                Text="CHIỀU CAO"
+                                TextColor="#A2ACBC" />
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="21"
+                                HorizontalTextAlignment="Center"
+                                LineBreakMode="WordWrap"
+                                Text="{Binding HeightText}"
+                                TextColor="#202838" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border
+                        Grid.Column="2"
+                        Padding="10,16"
+                        BackgroundColor="#F8FAFE"
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 20">
+                        <Border.Shadow>
+                            <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                        </Border.Shadow>
+                        <VerticalStackLayout HorizontalOptions="Center" Spacing="8" VerticalOptions="Center">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="11"
+                                HorizontalTextAlignment="Center"
+                                Text="BMI"
+                                TextColor="#A2ACBC" />
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="21"
+                                HorizontalTextAlignment="Center"
+                                Text="{Binding BmiText}"
+                                TextColor="#202838" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+
+                <Grid
+                    ColumnDefinitions="*,*,*"
+                    ColumnSpacing="18"
+                    HeightRequest="118"
+                    IsVisible="{Binding IsBusy}">
+                    <Grid.Behaviors>
+                        <behaviors:SkeletonAnimationBehavior IsActive="{Binding IsBusy}" />
+                    </Grid.Behaviors>
+                    <Border BackgroundColor="#E6EAF1" Stroke="Transparent" StrokeShape="RoundRectangle 20" />
+                    <Border Grid.Column="1" BackgroundColor="#E6EAF1" Stroke="Transparent" StrokeShape="RoundRectangle 20" />
+                    <Border Grid.Column="2" BackgroundColor="#E6EAF1" Stroke="Transparent" StrokeShape="RoundRectangle 20" />
+                </Grid>
+
+                <Border
+                    Padding="26,20"
+                    BackgroundColor="#F8FAFE"
+                    HeightRequest="108"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 22">
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding IsBusy}" TargetType="Border" Value="True">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.Shadow>
+                        <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                    </Border.Shadow>
+                    <Grid ColumnDefinitions="58,*,Auto" ColumnSpacing="12">
+                        <Border
+                            BackgroundColor="#E9EEF7"
+                            HeightRequest="54"
+                            Stroke="Transparent"
+                            StrokeShape="RoundRectangle 27"
+                            VerticalOptions="Center"
+                            WidthRequest="54">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="31"
+                                HorizontalTextAlignment="Center"
+                                Text="{Binding GoalIcon}"
+                                TextColor="#18C86A"
+                                VerticalTextAlignment="Center" />
+                        </Border>
+
+                        <VerticalStackLayout
+                            Grid.Column="1"
+                            Spacing="1"
+                            VerticalOptions="Center">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="12"
+                                Text="{Binding GoalLabel}"
+                                TextColor="#A2ACBC"
+                                TextTransform="Uppercase" />
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="35"
+                                Text="{Binding DailyCalorieTargetText}"
+                                TextColor="#232B3A" />
+                        </VerticalStackLayout>
+
+                        <Label
+                            Grid.Column="2"
+                            FontAttributes="Bold"
+                            FontSize="12"
+                            Text="KCAL/DAY"
+                            TextColor="#A2ACBC"
+                            VerticalOptions="Center" />
+                    </Grid>
+                </Border>
+
+                <Border
+                    Padding="22,18"
+                    BackgroundColor="#F8FAFE"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 22">
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding IsBusy}" TargetType="Border" Value="True">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.Shadow>
+                        <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                    </Border.Shadow>
+
+                    <VerticalStackLayout Spacing="16">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="18"
+                                Text="Cài đặt cá nhân"
+                                TextColor="#232B3A"
+                                VerticalOptions="Center" />
+                            <Button
+                                Grid.Column="1"
+                                BackgroundColor="#FFFFFF"
+                                Command="{Binding ToggleEditCommand}"
+                                CornerRadius="18"
+                                FontAttributes="Bold"
+                                FontSize="14"
+                                HeightRequest="36"
+                                Padding="18,0"
+                                Text="Edit"
+                                TextColor="#14A64B">
+                                <Button.Shadow>
+                                    <Shadow Brush="#26334D" Offset="0,8" Opacity="0.08" Radius="18" />
+                                </Button.Shadow>
+                            </Button>
+                        </Grid>
+
+                        <VerticalStackLayout IsVisible="{Binding IsEditExpanded}" Spacing="14">
+                            <Label FontAttributes="Bold" FontSize="12" Text="CÂN NẶNG (KG)" TextColor="#A2ACBC" />
+                            <Grid ColumnDefinitions="*,78" ColumnSpacing="12">
+                                <Slider
+                                    Maximum="180"
+                                    Minimum="35"
+                                    MinimumTrackColor="#18C86A"
+                                    ThumbColor="#18C86A"
+                                    Value="{Binding WeightKg}" />
+                                <Entry
+                                    Grid.Column="1"
+                                    BackgroundColor="#EEF2F8"
+                                    Keyboard="Numeric"
+                                    Text="{Binding WeightKg}"
+                                    TextColor="#232B3A" />
+                            </Grid>
+
+                            <Label FontAttributes="Bold" FontSize="12" Text="CHIỀU CAO (CM)" TextColor="#A2ACBC" />
+                            <Grid ColumnDefinitions="*,78" ColumnSpacing="12">
+                                <Slider
+                                    Maximum="220"
+                                    Minimum="120"
+                                    MinimumTrackColor="#18C86A"
+                                    ThumbColor="#18C86A"
+                                    Value="{Binding HeightCm}" />
+                                <Entry
+                                    Grid.Column="1"
+                                    BackgroundColor="#EEF2F8"
+                                    Keyboard="Numeric"
+                                    Text="{Binding HeightCm}"
+                                    TextColor="#232B3A" />
+                            </Grid>
+
+                            <Label FontAttributes="Bold" FontSize="12" Text="CƯỜNG ĐỘ TẬP LUYỆN" TextColor="#A2ACBC" />
+                            <Picker
+                                BackgroundColor="#EEF2F8"
+                                ItemsSource="{Binding ActivityLevelOptions}"
+                                SelectedItem="{Binding SelectedActivityLevel}"
+                                TextColor="#232B3A"
+                                TitleColor="#A2ACBC" />
+
+                            <Label FontAttributes="Bold" FontSize="12" Text="MỤC TIÊU" TextColor="#A2ACBC" />
+                            <Picker
+                                BackgroundColor="#EEF2F8"
+                                ItemsSource="{Binding GoalTypeOptions}"
+                                SelectedItem="{Binding SelectedGoalType}"
+                                TextColor="#232B3A"
+                                TitleColor="#A2ACBC" />
+
+                            <Button
+                                BackgroundColor="#18C86A"
+                                Command="{Binding SaveCommand}"
+                                CornerRadius="24"
+                                FontAttributes="Bold"
+                                HeightRequest="50"
+                                Text="Save &amp; Recalculate Goals"
+                                TextColor="#FFFFFF" />
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Border
+                    Padding="22,24"
+                    BackgroundColor="#F8FAFE"
+                    Stroke="Transparent"
+                    StrokeShape="RoundRectangle 22">
+                    <Border.Triggers>
+                        <DataTrigger Binding="{Binding IsBusy}" TargetType="Border" Value="True">
+                            <Setter Property="IsVisible" Value="False" />
+                        </DataTrigger>
+                    </Border.Triggers>
+                    <Border.Shadow>
+                        <Shadow Brush="#2A3449" Offset="0,12" Opacity="0.10" Radius="24" />
+                    </Border.Shadow>
+                    <VerticalStackLayout Spacing="16">
+                        <Label
+                            FontAttributes="Bold"
+                            FontSize="18"
+                            Text="LỘ TRÌNH HẰNG TUẦN"
+                            TextColor="#232B3A" />
+                        <GraphicsView
+                            x:Name="WeeklyChart"
+                            HeightRequest="190" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <Label
+                    FontSize="13"
+                    HorizontalTextAlignment="Center"
+                    IsVisible="{Binding HasStatus}"
+                    Text="{Binding StatusMessage}"
+                    TextColor="#6E788B" />
+
+                <Button
+                    BackgroundColor="Transparent"
+                    Command="{Binding SignOutCommand}"
+                    FontAttributes="Bold"
+                    FontSize="15"
+                    HeightRequest="48"
+                    Text="Sign out"
+                    TextColor="#FF4242" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <controls:BottomNavigationBar Grid.Row="1" ActiveTab="Profile" />
+    </Grid>
+</ContentPage>

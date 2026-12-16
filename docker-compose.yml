@@ -1,0 +1,37 @@
+services:
+  calai-api:
+    image: mcr.microsoft.com/dotnet/sdk:9.0
+    container_name: calai-api
+    working_dir: /src
+    command: dotnet run --project CalAI.API --urls http://0.0.0.0:5000
+    depends_on:
+      - postgres
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: Host=postgres;Port=5432;Database=${POSTGRES_DB};Username=${POSTGRES_USER};Password=${DB_PASSWORD}
+      Jwt__Secret: ${JWT_SECRET}
+      Jwt__ExpiryDays: 7
+      Gemini__ApiKey: ${GEMINI_API_KEY}
+      Gemini__Model: gemini-2.5-flash
+      HuggingFace__ApiKey: ${HUGGINGFACE_API_KEY}
+      HuggingFace__EndpointUrl: ${HUGGINGFACE_ENDPOINT_URL}
+      HuggingFace__ModelId: ${HUGGINGFACE_MODEL_ID}
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/src
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: calai-postgres
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - calai-postgres-data:/var/lib/postgresql/data
+
+volumes:
+  calai-postgres-data:

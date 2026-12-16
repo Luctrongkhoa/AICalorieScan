@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="CalAI.Mobile.Views.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:behaviors="clr-namespace:CalAI.Mobile.Behaviors"
+    xmlns:controls="clr-namespace:CalAI.Mobile.Views.Controls"
+    x:Name="HomeRoot"
+    BackgroundColor="#FAF9F7"
+    Shell.NavBarIsVisible="False">
+
+    <Grid BackgroundColor="#FAF9F7"
+            RowDefinitions="*,Auto">
+        <ScrollView Grid.Row="0"
+                BackgroundColor="Transparent">
+            <Grid Padding="24,48,24,36">
+                <Grid.Background>
+                    <RadialGradientBrush Center="0.05,0.09"
+                            Radius="0.95">
+                        <GradientStop Color="#EEF7F6"
+                                Offset="0.0"/>
+                        <GradientStop Color="#FBF5F2"
+                                Offset="0.62"/>
+                        <GradientStop Color="#FFFFFF"
+                                Offset="1.0"/>
+                    </RadialGradientBrush>
+                </Grid.Background>
+
+                <VerticalStackLayout Spacing="26">
+                    <Grid HeightRequest="70">
+                        <HorizontalStackLayout Spacing="10"
+                                VerticalOptions="End">
+                            <Border
+                                BackgroundColor="#000000"
+                                HeightRequest="92"
+                                Stroke="Transparent"
+                                StrokeShape="RoundRectangle 28"
+                                WidthRequest="92">
+                                <Border.Shadow>
+                                    <Shadow
+                                        Brush="#172033"
+                                        Offset="0,10"
+                                        Opacity="0.14"
+                                        Radius="18"/>
+                                </Border.Shadow>
+                                <Grid>
+                                    <Path
+                                        Aspect="Uniform"
+                                        Data="M12.1 2.1C13 6.4 8.7 7.2 8.7 11c0 2.3 1.8 4.1 4.1 4.1 2.7 0 4.7-2.1 4.7-5.1 0-2.9-1.8-5.2-4.2-7.9.2 2.3-.9 3.3-1.2 3.9-.3-.9-.2-2.1 0-3.9ZM7.2 9.7C5.6 11.2 4.8 13 4.8 15c0 4 3.2 7.2 7.2 7.2s7.2-3.2 7.2-7.2c0-3.4-1.7-6.3-4.9-9.4.1 1.4-.3 2.6-1.1 3.7-.6.8-1.5 1.3-1.5 2.5 0 1.1.8 1.9 1.9 1.9 1 0 1.8-.6 2.2-1.5.2.8.2 1.6 0 2.4-.5 2-2.1 3.3-4 3.3-2.3 0-4.2-1.8-4.2-4.1 0-1.7.8-2.8 1.7-4.1Z"
+                                        Fill="#FFFFFF"
+                                        HeightRequest="34"
+                                        HorizontalOptions="Center"
+                                        VerticalOptions="Center"
+                                        WidthRequest="34"/>
+                                </Grid>
+                            </Border>
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="36"
+                                Text="Cal AI"
+                                TextColor="#1F1B28"
+                                VerticalOptions="Center"/>
+                        </HorizontalStackLayout>
+                    </Grid>
+
+                    <ScrollView HorizontalScrollBarVisibility="Never"
+                            Orientation="Horizontal">
+                        <HorizontalStackLayout
+                            BindableLayout.ItemsSource="{Binding WeekDays}"
+                            Spacing="15">
+                            <BindableLayout.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid HeightRequest="86"
+                                            WidthRequest="56">
+                                        <Grid.GestureRecognizers>
+                                            <TapGestureRecognizer
+                                                Command="{Binding BindingContext.SelectDayCommand, Source={x:Reference HomeRoot}}"
+                                                CommandParameter="{Binding Date}"/>
+                                        </Grid.GestureRecognizers>
+
+                                        <Border
+                                            BackgroundColor="{Binding BackgroundColor}"
+                                            Stroke="{Binding BorderColor}"
+                                            StrokeThickness="0"
+                                            StrokeShape="RoundRectangle 20">
+                                            <VerticalStackLayout
+                                                HorizontalOptions="Center"
+                                                Spacing="8"
+                                                VerticalOptions="Center">
+                                                <Label
+                                                    FontAttributes="Bold"
+                                                    FontSize="14"
+                                                    HorizontalTextAlignment="Center"
+                                                    Text="{Binding DayName}"
+                                                    TextColor="{Binding TextColor}"/>
+                                                <Border
+                                                    BackgroundColor="Transparent"
+                                                    HeightRequest="38"
+                                                    Stroke="{Binding BorderColor}"
+                                                    StrokeDashArray="3,5"
+                                                    StrokeThickness="2.5"
+                                                    StrokeShape="RoundRectangle 19"
+                                                    WidthRequest="38">
+                                                    <Label
+                                                        FontAttributes="Bold"
+                                                        FontSize="18"
+                                                        HorizontalTextAlignment="Center"
+                                                        Text="{Binding DayNumber}"
+                                                        TextColor="{Binding NumberColor}"
+                                                        VerticalTextAlignment="Center"/>
+                                                </Border>
+                                            </VerticalStackLayout>
+                                        </Border>
+                                    </Grid>
+                                </DataTemplate>
+                            </BindableLayout.ItemTemplate>
+                        </HorizontalStackLayout>
+                    </ScrollView>
+
+                    <Label
+                        IsVisible="{Binding HasError}"
+                        FontSize="14"
+                        Text="{Binding ErrorMessage}"
+                        TextColor="#D94A4A"/>
+
+                    <Border
+                        Padding="30,30"
+                        BackgroundColor="#FFFFFF"
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 30">
+                        <Border.Shadow>
+                            <Shadow
+                                Brush="#22000000"
+                                Offset="0,16"
+                                Radius="28"
+                                Opacity="0.12"/>
+                        </Border.Shadow>
+                        <Grid ColumnDefinitions="*,132"
+                                HeightRequest="170">
+                            <VerticalStackLayout Spacing="2"
+                                    VerticalOptions="Center">
+                                <Label
+                                    FontAttributes="Bold"
+                                    FontSize="46"
+                                    Text="{Binding CaloriesLeftText}"
+                                    TextColor="#000000"/>
+                                <HorizontalStackLayout Spacing="6">
+                                    <Label
+                                        FontAttributes="Bold"
+                                        FontSize="16"
+                                        Text="Calo còn lại"
+                                        TextColor="#85858C"/>
+                                    <Label
+                                        FontAttributes="Bold"
+                                        FontSize="16"
+                                        Text="&#x232C;"
+                                        TextColor="#85858C"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+
+                            <Grid
+                                Grid.Column="1"
+                                HeightRequest="124"
+                                HorizontalOptions="Center"
+                                VerticalOptions="Center"
+                                WidthRequest="124">
+                                <GraphicsView
+                                    x:Name="CalorieRingView"
+                                    HeightRequest="124"
+                                    WidthRequest="124"/>
+                                <Label
+                                    FontAttributes="Bold"
+                                    FontSize="36"
+                                    HorizontalTextAlignment="Center"
+                                    Text="&#x1F525;"
+                                    TextColor="#000000"
+                                    VerticalTextAlignment="Center"/>
+                            </Grid>
+                        </Grid>
+                    </Border>
+
+                    <Grid ColumnDefinitions="*,*,*"
+                            ColumnSpacing="12">
+                        <Border
+                            Padding="13,18"
+                            BackgroundColor="#FFFFFF"
+                            Stroke="Transparent"
+                            StrokeShape="RoundRectangle 22">
+                            <Border.Shadow>
+                                <Shadow Brush="#18000000"
+                                        Offset="0,12"
+                                        Radius="20"
+                                        Opacity="0.12"/>
+                            </Border.Shadow>
+                            <VerticalStackLayout Spacing="13">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold"
+                                            FontSize="21"
+                                            Text="{Binding ProteinLeftText}"
+                                            TextColor="#000000"/>
+                                    <Label FontAttributes="Bold"
+                                            FontSize="12"
+                                            Text="Protein còn lại"
+                                            TextColor="#85858C"/>
+                                </VerticalStackLayout>
+                                <Border
+                                    BackgroundColor="#FFFFFF"
+                                    HeightRequest="80"
+                                    HorizontalOptions="Center"
+                                    Stroke="#F0F1F8"
+                                    StrokeThickness="8"
+                                    StrokeShape="RoundRectangle 40"
+                                    WidthRequest="80">
+                                    <Label
+                                        FontSize="24"
+                                        HorizontalTextAlignment="Center"
+                                        Text="&#x1F357;"
+                                        VerticalTextAlignment="Center"/>
+                                </Border>
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border
+                            Grid.Column="1"
+                            Padding="13,18"
+                            BackgroundColor="#FFFFFF"
+                            Stroke="Transparent"
+                            StrokeShape="RoundRectangle 22">
+                            <Border.Shadow>
+                                <Shadow Brush="#18000000"
+                                        Offset="0,12"
+                                        Radius="20"
+                                        Opacity="0.12"/>
+                            </Border.Shadow>
+                            <VerticalStackLayout Spacing="13">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold"
+                                            FontSize="21"
+                                            Text="{Binding CarbsLeftText}"
+                                            TextColor="#000000"/>
+                                    <Label FontAttributes="Bold"
+                                            FontSize="12"
+                                            Text="Carbs còn lại"
+                                            TextColor="#85858C"/>
+                                </VerticalStackLayout>
+                                <Border
+                                    BackgroundColor="#FFFFFF"
+                                    HeightRequest="80"
+                                    HorizontalOptions="Center"
+                                    Stroke="#F0F1F8"
+                                    StrokeThickness="8"
+                                    StrokeShape="RoundRectangle 40"
+                                    WidthRequest="80">
+                                    <Label
+                                        FontSize="24"
+                                        HorizontalTextAlignment="Center"
+                                        Text="&#x1F33E;"
+                                        VerticalTextAlignment="Center"/>
+                                </Border>
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <Border
+                            Grid.Column="2"
+                            Padding="13,18"
+                            BackgroundColor="#FFFFFF"
+                            Stroke="Transparent"
+                            StrokeShape="RoundRectangle 22">
+                            <Border.Shadow>
+                                <Shadow Brush="#18000000"
+                                        Offset="0,12"
+                                        Radius="20"
+                                        Opacity="0.12"/>
+                            </Border.Shadow>
+                            <VerticalStackLayout Spacing="13">
+                                <VerticalStackLayout Spacing="3">
+                                    <Label FontAttributes="Bold"
+                                            FontSize="21"
+                                            Text="{Binding FatLeftText}"
+                                            TextColor="#000000"/>
+                                    <Label FontAttributes="Bold"
+                                            FontSize="12"
+                                            Text="Fat còn lại"
+                                            TextColor="#85858C"/>
+                                </VerticalStackLayout>
+                                <Border
+                                    BackgroundColor="#FFFFFF"
+                                    HeightRequest="80"
+                                    HorizontalOptions="Center"
+                                    Stroke="#F0F1F8"
+                                    StrokeThickness="8"
+                                    StrokeShape="RoundRectangle 40"
+                                    WidthRequest="80">
+                                    <Label
+                                        FontSize="24"
+                                        HorizontalTextAlignment="Center"
+                                        Text="&#x1FAD0;"
+                                        VerticalTextAlignment="Center"/>
+                                </Border>
+                            </VerticalStackLayout>
+                        </Border>
+                    </Grid>
+
+                    <Label
+                        Margin="-8,28,0,0"
+                        FontAttributes="Bold"
+                        FontSize="26"
+                        Text="Món ăn gần nhất"
+                        TextColor="#1F1B28"/>
+
+                    <VerticalStackLayout
+                        BindableLayout.ItemsSource="{Binding MealGroups}"
+                        IsVisible="{Binding HasLogs}"
+                        Spacing="14">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate>
+                                <VerticalStackLayout Spacing="10">
+                                    <Label
+                                        FontAttributes="Bold"
+                                        FontSize="16"
+                                        Text="{Binding Name}"
+                                        TextColor="#1F1B28"/>
+
+                                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding .}"
+                                            Spacing="10">
+                                        <BindableLayout.ItemTemplate>
+                                            <DataTemplate>
+                                                <SwipeView>
+                                                    <SwipeView.RightItems>
+                                                        <SwipeItems Mode="Execute">
+                                                            <SwipeItem
+                                                                BackgroundColor="#D94A4A"
+                                                                Command="{Binding BindingContext.DeleteLogCommand, Source={x:Reference HomeRoot}}"
+                                                                CommandParameter="{Binding Id}"
+                                                                Text="Delete"/>
+                                                        </SwipeItems>
+                                                    </SwipeView.RightItems>
+
+                                                    <Border
+                                                        Padding="18"
+                                                        BackgroundColor="#FFFFFF"
+                                                        Stroke="#EEEEF3"
+                                                        StrokeShape="RoundRectangle 18">
+                                                        <Grid ColumnDefinitions="44,*,Auto"
+                                                                ColumnSpacing="12"
+                                                                RowDefinitions="Auto,Auto"
+                                                                RowSpacing="4">
+                                                            <Border
+                                                                Grid.RowSpan="2"
+                                                                BackgroundColor="#F3F4F8"
+                                                                HeightRequest="44"
+                                                                Stroke="Transparent"
+                                                                StrokeShape="RoundRectangle 22"
+                                                                WidthRequest="44">
+                                                                <Label
+                                                                    FontSize="22"
+                                                                    HorizontalTextAlignment="Center"
+                                                                    Text="&#x1F957;"
+                                                                    VerticalTextAlignment="Center"/>
+                                                            </Border>
+                                                            <Label
+                                                                Grid.Column="1"
+                                                                FontAttributes="Bold"
+                                                                FontSize="16"
+                                                                LineBreakMode="TailTruncation"
+                                                                Text="{Binding FoodName}"
+                                                                TextColor="#1F1B28"/>
+                                                            <Label
+                                                                Grid.Column="2"
+                                                                FontAttributes="Bold"
+                                                                FontSize="15"
+                                                                Text="{Binding CaloriesText}"
+                                                                TextColor="#1F1B28"/>
+                                                            <Label
+                                                                Grid.Row="1"
+                                                                Grid.Column="1"
+                                                                FontSize="13"
+                                                                Text="{Binding PortionText}"
+                                                                TextColor="#85858C"/>
+                                                        </Grid>
+                                                    </Border>
+                                                </SwipeView>
+                                            </DataTemplate>
+                                        </BindableLayout.ItemTemplate>
+                                    </VerticalStackLayout>
+                                </VerticalStackLayout>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <Border
+                        Padding="22,28"
+                        BackgroundColor="#F8F8FC"
+                        IsVisible="{Binding HasNoLogs}"
+                        Stroke="#E9E9EF"
+                        StrokeThickness="1.3"
+                        StrokeShape="RoundRectangle 20">
+                        <Border.Triggers>
+                            <DataTrigger Binding="{Binding IsBusy}"
+                                    TargetType="Border"
+                                    Value="True">
+                                <Setter Property="IsVisible"
+                                        Value="False"/>
+                            </DataTrigger>
+                        </Border.Triggers>
+                        <VerticalStackLayout HorizontalOptions="Center"
+                                Spacing="18">
+                            <Grid HeightRequest="74"
+                                    HorizontalOptions="Center"
+                                    WidthRequest="230">
+                                <Border
+                                    Margin="24,18,24,0"
+                                    BackgroundColor="#ECEEF4"
+                                    HeightRequest="34"
+                                    Stroke="Transparent"
+                                    StrokeShape="RoundRectangle 17"
+                                    VerticalOptions="End"/>
+                                <Border
+                                    Padding="18,12"
+                                    BackgroundColor="#FFFFFF"
+                                    HeightRequest="58"
+                                    Stroke="Transparent"
+                                    StrokeShape="RoundRectangle 17">
+                                    <Border.Shadow>
+                                        <Shadow Brush="#16000000"
+                                                Offset="0,6"
+                                                Radius="14"
+                                                Opacity="0.14"/>
+                                    </Border.Shadow>
+                                    <Grid ColumnDefinitions="54,*"
+                                            ColumnSpacing="14">
+                                        <Label
+                                            FontSize="32"
+                                            HorizontalTextAlignment="Center"
+                                            Text="&#x1F957;"
+                                            VerticalTextAlignment="Center"/>
+                                        <VerticalStackLayout Grid.Column="1"
+                                                Spacing="10"
+                                                VerticalOptions="Center">
+                                            <Border BackgroundColor="#E5E5E5"
+                                                    HeightRequest="8"
+                                                    Stroke="Transparent"
+                                                    StrokeShape="RoundRectangle 4"/>
+                                            <Border BackgroundColor="#E5E5E5"
+                                                    HeightRequest="8"
+                                                    Stroke="Transparent"
+                                                    StrokeShape="RoundRectangle 4"
+                                                    WidthRequest="92"
+                                                    HorizontalOptions="Start"/>
+                                        </VerticalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </Grid>
+                            <Label
+                                FontAttributes="Bold"
+                                FontSize="18"
+                                HorizontalTextAlignment="Center"
+                                Text="Nhấn vào + để thêm bữa ăn đầu tiên của bạn"
+                                TextColor="#85858C"/>
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <VerticalStackLayout IsVisible="{Binding IsBusy}"
+                            Spacing="10">
+                        <VerticalStackLayout.Behaviors>
+                            <behaviors:SkeletonAnimationBehavior IsActive="{Binding IsBusy}"/>
+                        </VerticalStackLayout.Behaviors>
+                        <Border BackgroundColor="#F0F1F6"
+                                HeightRequest="84"
+                                Stroke="Transparent"
+                                StrokeShape="RoundRectangle 18"/>
+                        <Border BackgroundColor="#F0F1F6"
+                                HeightRequest="84"
+                                Stroke="Transparent"
+                                StrokeShape="RoundRectangle 18"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Grid>
+        </ScrollView>
+        <controls:BottomNavigationBar Grid.Row="1"
+                ActiveTab="Home"/>
+    </Grid>
+</ContentPage>

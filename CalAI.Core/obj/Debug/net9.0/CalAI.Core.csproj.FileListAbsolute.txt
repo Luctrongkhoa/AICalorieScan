@@ -1,0 +1,12 @@
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/bin/Debug/net9.0/CalAI.Core.deps.json
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/bin/Debug/net9.0/CalAI.Core.dll
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/bin/Debug/net9.0/CalAI.Core.pdb
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.AssemblyInfoInputs.cache
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.AssemblyInfo.cs
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.csproj.CoreCompileInputs.cache
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.dll
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/refint/CalAI.Core.dll
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.pdb
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/ref/CalAI.Core.dll
+/Volumes/MySSD/StudyFiles/CacCongNgheLapTrinhHienDai/AICalorieScan/CalAI.Core/obj/Debug/net9.0/CalAI.Core.sourcelink.json
